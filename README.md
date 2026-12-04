@@ -88,6 +88,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 ## Writing & Editing
 
 - [Jenni AI](https://jenni.ai/) - AI writing assistant specifically for academic writing with citation support and paraphrasing.
+- [Bibby](https://trybibby.com/) - AI research assistant that finds papers, verifies citations against source documents, and drafts citation-backed academic writing.
 - [Paperpal](https://paperpal.com/) - AI grammar and language checker trained on millions of published papers. By Cactus Communications.
 - [Writefull](https://www.writefull.com/) - AI writing tool trained on published journal articles. Integrated into Overleaf.
 - [Trinka](https://www.trinka.ai/) - AI grammar checker for academic and technical writing with style and tone suggestions.
