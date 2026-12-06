@@ -83,6 +83,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 - [Explainpaper](https://www.explainpaper.com/) - Upload a paper, highlight confusing text, get AI explanations.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF document. Particularly useful for long research papers and reports.
 - [Scholarcy](https://www.scholarcy.com/) - AI summarizer that creates flashcards of key findings, methods, and contributions.
+- [TwinRead](https://twinread.cloud/en/pubmed-reading?utm_source=awesome_scientific_ai_tools&utm_medium=directory&utm_campaign=pubmed_growth) - Browser extension for reading PubMed and PMC papers with bilingual translation, full-text lookup, and optional AI-assisted PICO summaries.
 - [Unriddle](https://www.unriddle.ai/) - AI assistant for understanding complex documents. Generates knowledge graphs from papers.
 
 ## Writing & Editing
