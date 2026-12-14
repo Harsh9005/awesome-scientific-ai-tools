@@ -82,6 +82,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 - [SciSpace](https://typeset.io/) - AI copilot for reading papers. Explains text, math, and tables in plain language.
 - [Explainpaper](https://www.explainpaper.com/) - Upload a paper, highlight confusing text, get AI explanations.
 - [ChatPDF](https://www.chatpdf.com/) - Chat with any PDF document. Particularly useful for long research papers and reports.
+- [Cotton for Academic Researchers](https://www.heycotton.app/for/academic-researchers) - Chrome extension that explains dense sentences in plain words, answers questions about an open PDF with the page, and keeps quotes with their source.
 - [Scholarcy](https://www.scholarcy.com/) - AI summarizer that creates flashcards of key findings, methods, and contributions.
 - [Unriddle](https://www.unriddle.ai/) - AI assistant for understanding complex documents. Generates knowledge graphs from papers.
 
