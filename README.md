@@ -87,6 +87,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 
 ## Writing & Editing
 
+- [Alfred Scholar](https://www.alfredscholar.com/) - Academic research workspace with source-grounded PDF chat, literature review agents, and a LaTeX editor that checks citations against Crossref.
 - [Jenni AI](https://jenni.ai/) - AI writing assistant specifically for academic writing with citation support and paraphrasing.
 - [Paperpal](https://paperpal.com/) - AI grammar and language checker trained on millions of published papers. By Cactus Communications.
 - [Writefull](https://www.writefull.com/) - AI writing tool trained on published journal articles. Integrated into Overleaf.
