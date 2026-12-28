@@ -76,6 +76,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 - [Mendeley](https://www.mendeley.com/) - Reference manager with social networking features, PDF annotation, and collaboration tools.
 - [EndNote](https://endnote.com/) - Industry-standard reference manager with journal style databases and Cite While You Write for Word.
 - [ReadCube Papers](https://www.papersapp.com/) - AI-enhanced reference manager with smart recommendations and enhanced PDF reader.
+- [veripaper](https://github.com/szzxli/veripaper) - Open-source checker that verifies each citation exists in CrossRef/arXiv and flags fabricated or retracted references.
 
 ## Research Reading & Comprehension
 
