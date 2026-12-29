@@ -164,6 +164,7 @@ Skills and plugins that extend AI coding agents (Claude Code, Cursor, Codex) for
 
 ## Research Workflow Automation
 
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Build n8n mission manifests from controlled observations and compare them locally.
 - [Snakemake](https://snakemake.readthedocs.io/) - Python-based workflow management for reproducible and scalable data analysis.
 - [Apache Airflow](https://airflow.apache.org/) - Platform to programmatically author, schedule, and monitor data workflows.
 - [Prefect](https://www.prefect.io/) - Modern workflow orchestration for data engineering and ML pipelines.
